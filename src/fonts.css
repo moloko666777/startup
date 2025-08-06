@@ -1,0 +1,16 @@
+/* Подключение локальных переменных шрифтов */
+@font-face {
+  font-family: 'Inter';
+  src: url('./font/Inter-VariableFont.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('./font/Raleway-VariableFont_wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+} 
